@@ -184,8 +184,8 @@ importers:
   .:
     dependencies:
       '@masatomakino/raf-ticker':
-        specifier: 0.5.3 - 0.6.x
-        version: 0.6.4
+        specifier: 0.5.3 - 0.7.x
+        version: 0.7.0
       eventemitter3:
         specifier: ^5.0.1
         version: 5.0.4
@@ -297,8 +297,8 @@ packages:
   '@masatomakino/fake-mouse-event@0.3.0':
     resolution: {integrity: sha512-Th2ob+0RCMBgy7wVEUdlzTiwaDs5pvqPspV3jnCBMCmGaamXv/bwpcewH9LH0PySirHSLmT/lNZi0OZWbUG9rg==}
 
-  '@masatomakino/raf-ticker@0.6.4':
-    resolution: {integrity: sha512-D5vGV0rb6ZK7AHO0YK8shZMANKOVZdUeYiH1SIzQXR0KCrvOrajkf40nFpxgaHKJifEwGRbF0pB35vk5MdU4zw==}
+  '@masatomakino/raf-ticker@0.7.0':
+    resolution: {integrity: sha512-AiOMQbeKc68GnOU3D7AYt7I9PSXo7+Y2wuZ9Kh2/anVcriAwKUDPPly3G5BowNO7pUXIvHG6zQ6RcDHtI7dzPQ==}
 
   '@napi-rs/wasm-runtime@1.2.6':
     resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
@@ -2170,7 +2170,7 @@ snapshots:
 
   '@masatomakino/fake-mouse-event@0.3.0': {}
 
-  '@masatomakino/raf-ticker@0.6.4':
+  '@masatomakino/raf-ticker@0.7.0':
     dependencies:
       eventemitter3: 5.0.4
 
