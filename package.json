@@ -1,6 +1,6 @@
 {
   "name": "@masatomakino/threejs-drag-watcher",
-  "version": "0.13.3",
+  "version": "0.13.4",
   "description": "Mouse drag watcher for three.js",
   "keywords": [
     "threejs"
