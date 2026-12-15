@@ -42,7 +42,6 @@
     "test:watch": "vp test",
     "lint": "vp check",
     "pre-commit": "vp fmt --no-error-on-unmatched-pattern",
-    "pre-push": "vp check && pnpm test",
     "start:dev": "pnpm run server & pnpm run watch:tsc",
     "build": "pnpm run buildTS && pnpm run demo",
     "demo": "demo-showcase build --distDir ./docs/demo --body '<canvas id=\"webgl-canvas\" width=\"1280\" height=\"640\"></canvas>'",
